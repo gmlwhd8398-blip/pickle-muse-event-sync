@@ -1,7 +1,10 @@
 from datetime import datetime, timezone
 import hashlib
+import json
 import os
 import sqlite3
+import threading
+import urllib.request
 from typing import Literal, Optional
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query
@@ -9,6 +12,12 @@ from pydantic import BaseModel, Field
 
 DB_PATH = os.environ.get("DB_PATH", "events.db")
 API_TOKEN = os.environ.get("API_TOKEN", "")
+# Public seed file kept in the GitHub repo, so the free plan's ephemeral disk
+# losing its SQLite file on every restart does not empty the shared board.
+SEED_URL = os.environ.get(
+    "SEED_URL",
+    "https://raw.githubusercontent.com/gmlwhd8398-blip/pickle-muse-event-sync/main/seed-events.json",
+)
 
 app = FastAPI(
     title="Event Sync API",
@@ -58,6 +67,38 @@ def init_db() -> None:
 
 
 init_db()
+
+
+def load_seed() -> dict:
+    """Insert any events from SEED_URL that the local DB does not have yet."""
+    try:
+        with urllib.request.urlopen(SEED_URL, timeout=15) as resp:
+            items = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:  # network/JSON problems must never break the API
+        return {"ok": False, "error": str(exc)[:200]}
+    created = 0
+    existing = 0
+    with get_conn() as conn:
+        for raw in items:
+            try:
+                item = EventUpsert(**raw)
+            except Exception:
+                continue
+            _, was_created = upsert_one(conn, item)
+            if was_created:
+                created += 1
+            else:
+                existing += 1
+    return {"ok": True, "created": created, "already_exists": existing}
+
+
+def seed_in_background() -> None:
+    threading.Thread(target=load_seed, daemon=True).start()
+
+
+@app.on_event("startup")
+def on_startup() -> None:
+    seed_in_background()
 
 
 def verify_token(
@@ -162,6 +203,12 @@ def create_event(item: EventUpsert):
     with get_conn() as conn:
         row, created = upsert_one(conn, item)
     return {"created": created, "event": row}
+
+
+@app.post("/admin/reseed", dependencies=[Depends(verify_token)])
+def admin_reseed():
+    """Re-read the repo seed file (safe to call any time; only adds missing rows)."""
+    return load_seed()
 
 
 @app.post("/events/bulk", dependencies=[Depends(verify_token)])
