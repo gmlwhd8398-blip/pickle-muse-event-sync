@@ -493,7 +493,7 @@
  {
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
   "title": "서점ON(한국서점연합회) 다이소 5천원 100명",
-  "platform": "구글폼 7p",
+  "platform": "구글폼(설문) 7p",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
@@ -501,7 +501,7 @@
  {
   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
   "title": "한국잡월드 올리브영 2만원 30명",
-  "platform": "구글폼 4p",
+  "platform": "구글폼(설문) 4p",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
@@ -509,22 +509,22 @@
  {
   "url": "https://forms.gle/rhnFpdm7X8H3MtUv7",
   "title": "KOFICE 배민 1만원 10명",
-  "platform": "구글폼 4p",
+  "platform": "구글폼(설문) 4p",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://form.naver.com/response/4NCnNLpiDSS",
-  "title": "해양수산부 소통24 '2차 국가어항 인식도' 커피 35명",
-  "platform": "네이버폼",
+  "title": "해양수산부 소통24 커피 35명",
+  "platform": "네이버폼(설문)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
-  "title": "강남구 강남라이프 12월 가로세로퀴즈 이마트 3만원 20명",
+  "title": "강남구 강남라이프 이마트 3만원 20명",
   "platform": "자체 퍼즐",
   "owner": "pickle",
   "status": "entered",
@@ -532,24 +532,24 @@
  },
  {
   "url": "https://i.listovey.com/r/YtZu7",
-  "title": "해남군의회 SNS 만족도 커피 20명",
-  "platform": "리스토베이",
+  "title": "해남군의회 커피 20명",
+  "platform": "리스토베이(설문)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://campaign.daum-kg.net/2026sse/",
-  "title": "행안부×다음 사회연대경제 **능력고사** BBQ 20·투썸 100",
-  "platform": "다음캠페인",
+  "title": "행안부×다음 사회연대경제 능력고사 BBQ 20·투썸 100",
+  "platform": "다음캠페인(퀴즈)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://form.naver.com/response/Ls7MXaHMEvA",
-  "title": "경기도 뉴스레터 4주차 퀴즈 네이버페이 5천원 100명",
-  "platform": "네이버폼",
+  "title": "경기도 네이버페이 5천원 100명",
+  "platform": "네이버폼(퀴즈)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
@@ -557,39 +557,119 @@
  {
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
   "title": "지역N문화 이디야 100·카톡선물 3만원 10",
-  "platform": "구글폼 5p",
+  "platform": "구글폼(설문) 5p",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://form.naver.com/response/CHcMVGldTnh",
-  "title": "국민권익위 국민참여 정책평가 1분과 (경품·연락처 문항 없음)",
-  "platform": "네이버폼",
+  "title": "국민권익위 (경품·연락처 문항 없음)",
+  "platform": "네이버폼(설문)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
-  "title": "행복한교육(교육부) 2026 겨울호 빈칸퀴즈 모바일 상품권 추첨",
-  "platform": "자체폼",
+  "title": "행복한교육(교육부) 모바일 상품권 추첨",
+  "platform": "자체폼(퀴즈)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://form.naver.com/response/GBYgnFB5Gql",
-  "title": "arte라이브러리 디지털도서관 개편 만족도 메가커피 100 + 네이버페이 5천·1만 65",
-  "platform": "네이버폼",
+  "title": "arte라이브러리 메가커피 100 + 네이버페이 5천·1만 65",
+  "platform": "네이버폼(설문)",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
  },
  {
   "url": "https://form.naver.com/response/GhwLDjRGJCO",
-  "title": "대구 동구 SNS 만족도('성적표를 부탁해') 스타벅스 100명",
+  "title": "대구 동구 스타벅스 100명",
+  "platform": "네이버폼(설문)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/I9wrveCUrHM",
+  "title": "국가기록원 커피 1만원 상당 120명",
+  "platform": "네이버폼(퀴즈+설문)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+  "title": "부산항만공사 커피 기프티콘 100명",
+  "platform": "구글폼(투표)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+  "title": "영상물등급위원회 네이버페이 1만원 206명",
+  "platform": "구글폼(설문) 7p",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://www.instagram.com/p/DgoPBuMHzWS/",
+  "title": "광동제약 (@kwangdong_official) 광동 헛개차 GS25 기프티콘 100명 (총 200명 추첨)",
+  "platform": "인스타그램",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://www.instagram.com/p/Dgyf-gtvv54/",
+  "title": "전통시장육성재단 × 익산 청년몰 투썸 고구마 생크림 케이크(쁘띠)+아메리카노 R 60명",
+  "platform": "인스타그램→구글폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32",
+  "title": "충북인터넷방송(CBITV) 만족도 설문 모바일 상품권 1만원 200명",
+  "platform": "자체폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://mpb.opentest.kr/",
+  "title": "기획예산처 「2026년 기획예산처 정책 MVP 심사」 2만원 상당 기프티콘 100명",
+  "platform": "자체 투표",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+  "title": "정보통신정책연구원 ICT 통계포털(ITSTAT) 이용자 만족도 커피 기프티콘 120명",
+  "platform": "자체 설문",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+  "title": "국가해양환경교육센터(해양환경공단) 플랫폼 이용만족도·교육과정 설문 투썸 케이크 10명 + 아메리카노 90명",
   "platform": "네이버폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://campaign.daum-kg.net/shineyouth/",
+  "title": "교육부 「청년의 오늘이 더 빛날 수 있도록」 투썸플레이스 아메리카노 100명",
+  "platform": "캠페인 페이지",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
