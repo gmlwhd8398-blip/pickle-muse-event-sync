@@ -600,7 +600,7 @@
   "entered_by": "pickle"
  },
  {
-  "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+  "url": "https://www.nculture.org/ser/noticeDetail.do?nttId=225",
   "title": "지역N문화 이디야 100·카톡선물 3만원 10",
   "platform": "구글폼(설문) 5p",
   "owner": "pickle",
@@ -632,7 +632,7 @@
   "entered_by": "pickle"
  },
  {
-  "url": "https://form.naver.com/response/GhwLDjRGJCO",
+  "url": "https://blog.naver.com/dgdonggu/224520177277",
   "title": "대구 동구 스타벅스 100명",
   "platform": "네이버폼(설문)",
   "owner": "pickle",
@@ -840,9 +840,9 @@
   "entered_by": "pickle"
  },
  {
-  "url": "https://forms.gle/LeHWi9DxRHRkDMss8",
+  "url": "https://www.instagram.com/p/Dg6MwbZTAOi/",
   "title": "인천항만공사 투썸플레이스 커피&디저트 세트 (100명)",
-  "platform": "구글폼(4p)",
+  "platform": "구글폼(4p)+인스타그램",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
@@ -851,6 +851,102 @@
   "url": "https://forms.gle/SUYaGLNx97i1nQwBA",
   "title": "교육부·EBS 함께학교 편의점 모바일 상품권 5,000원 (100명)",
   "platform": "구글폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://d1rd3u11s41u0c.cloudfront.net/",
+  "title": "한국의료기기안전정보원 (@nids_korea) 투썸플레이스 아메리카노 R (200명)",
+  "platform": "인스타그램+자체 설문",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://forms.gle/AYVrmojXWCR1jXyDA",
+  "title": "한국교통안전공단 (@kotsa_kr) 컴포즈커피 아메리카노 (200명)",
+  "platform": "인스타그램+구글폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/LHG4GJ0N5mY",
+  "title": "광주녹색구매지원센터 기프티콘 (50명)",
+  "platform": "네이버폼(초성퀴즈)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSf8ljXjcbHeo813pw3r1T5FCmbhjAfdOdRYPv8NuAweEX5Phw/viewform",
+  "title": "대구시민공익활동지원센터 모바일 쿠폰 (50명)",
+  "platform": "구글폼(설문)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+  "title": "대구광역시 「금주의 퀴즈」 제383회 모바일 상품권 5,000원 (10명)",
+  "platform": "자체폼(퀴즈)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+  "title": "서울특별시의회 월간 〈서울의회〉 vol.290 투썸플레이스 떠먹는 아박+아메리카노 (10명)",
+  "platform": "자체 웹진 퀴즈",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+  "title": "행정안전부 지진안전 누리집 모바일 상품권 5,000원 (30명)",
+  "platform": "구글폼(퀴즈)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/5ICuoJLc9MS",
+  "title": "한국장애인고용공단 〈장애인과 일터〉 vol.380 음료 기프티콘 (10명)",
+  "platform": "웹진→네이버폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/8KdmBcTRjYg",
+  "title": "인사혁신처 「국민추천제 홍보 문구 공모」 커피 쿠폰 1만원 (165명) + 최우수 10만원 (2점)",
+  "platform": "네이버폼",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/F4WAPuqiNFq",
+  "title": "한국원자력환경공단 2026년 2차 누리집 만족도 조사 투썸플레이스 아메리카노 (100명)",
+  "platform": "네이버폼(설문)",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+  "title": "지역N문화 이디야 100·카톡선물 3만원 10",
+  "platform": "구글폼 5p",
+  "owner": "pickle",
+  "status": "entered",
+  "entered_by": "pickle"
+ },
+ {
+  "url": "https://form.naver.com/response/GhwLDjRGJCO",
+  "title": "대구 동구 SNS 만족도('성적표를 부탁해') 스타벅스 100명",
+  "platform": "네이버폼",
   "owner": "pickle",
   "status": "entered",
   "entered_by": "pickle"
